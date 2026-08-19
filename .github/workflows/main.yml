@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pull-requests: write # Gives the action permission to post review comments
+      pull-requests: write
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
