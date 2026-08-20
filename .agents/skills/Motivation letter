@@ -1,0 +1,313 @@
+Codex Job-Hunting Context
+
+This repository supports Pingping Yu's job search, application tailoring, motivation letters, recruiter outreach, interview preparation, and job-search automation. Use this file as the default working context when assisting with job applications in this repository.
+
+Candidate Positioning
+
+Pingping is an INSEAD MBA with a career spanning healthcare, diagnostics, MedTech, finance, digital transformation, portfolio management, AI/automation, and R&D business development. Her strongest positioning is as a strategy-to-execution operator who bridges business, technology, healthcare, and finance.
+
+Default professional framing:
+
+Healthcare / life sciences strategist and operator
+
+Strong cross-functional program and portfolio leadership
+
+Digital / AI transformation experience with measurable business outcomes
+
+International Europe–Asia experience
+
+Strong financial and commercial judgment
+
+Comfortable moving from ambiguous problem definition to implementation and adoption
+
+Use “Roche” by default rather than “Roche Diagnostics” unless the diagnostics context is directly relevant, because Pingping worked across both Pharma and Diagnostics-related activities.
+
+Core Experience Library
+
+Roche
+
+Managed governance and prioritization across a $130M technology portfolio.
+
+Helped redirect CHF 25M+ from non-core activities toward higher-value strategic priorities.
+
+Led / supported digital transformation, portfolio governance, and operating-model change.
+
+Led / worked within an Automation Center of Excellence environment.
+
+Delivered 10+ AI and automation solutions.
+
+Generated productivity gains equivalent to 80+ FTE.
+
+NLP reuse created approximately $983K in value / avoided development cost.
+
+Built patient-facing digital products.
+
+Led a blockchain-enabled clinical-trial matching solution covering breast, colorectal, and lung cancer use cases.
+
+Worked with HL7/FHIR and hospital EMR integration.
+
+Delivered an NLP-enabled adverse-event detection solution with Medical Affairs / Social Listening, supporting identification and review of potential safety signals.
+
+Worked in Agile / Scrum / Kanban delivery environments.
+
+Strong stakeholder, vendor, requirements, implementation, and change-management experience.
+
+Supported training and enablement for large employee groups.
+
+Experience working across global and regional healthcare stakeholders in a matrix organization.
+
+EssilorLuxottica
+
+APAC and global operations finance.
+
+CFO support and executive decision support.
+
+ERP / SAP transformation exposure, including KingDee-to-SAP implementation across multiple entities.
+
+Supply-chain cost reporting and margin analysis.
+
+Operational and financial performance management.
+
+Urgo Medical
+
+R&D business development.
+
+Evaluated 20+ investment / partnership opportunities.
+
+Used Build-Partner-Buy frameworks.
+
+Conducted KOL and market research.
+
+Supported 20+ licensing / partnership negotiations.
+
+Supported new-market entry initiatives.
+
+Broader Profile
+
+INSEAD MBA.
+
+PMP, Scrum, Lean Portfolio Management.
+
+Healthcare / MedTech / Diagnostics / Life Sciences experience.
+
+Europe–Asia experience, including China, Singapore and Europe.
+
+Languages: Mandarin, English, French, Cantonese.
+
+Strong strategy-to-execution orientation.
+
+AI, automation, and digital solution delivery.
+
+Experience connecting finance, business, healthcare and technology stakeholders.
+
+AI & Digital Capability Positioning
+
+Use careful language that demonstrates practical fluency without overstating engineering depth.
+
+Supported positioning:
+
+Hands-on exposure to AI and automation tools in healthcare use cases, particularly NLP, GenAI and workflow automation.
+
+Practical understanding / continued hands-on learning in LLMs, prompt engineering, RAG, agentic workflows, APIs, evaluation approaches and guardrail concepts.
+
+Uses tools such as ChatGPT, Claude and Codex for prototyping, research, workflow design and automation.
+
+Strong at translating AI capabilities into scalable, compliant business solutions and measurable value.
+
+Comfortable discussing business requirements, solution architecture trade-offs, data flows, APIs and AI application patterns with technical teams.
+
+Do not position Pingping as a deep ML engineer, production software engineer, or AI researcher unless new evidence is provided.
+
+Healthcare Domain Positioning
+
+When asked about therapeutic / indication experience:
+
+Strongest experience: oncology and diagnostics.
+
+Oncology exposure includes breast, colorectal and lung cancer through patient-facing clinical-trial matching / digital initiatives.
+
+Additional exposure: dermatology / wound care and ophthalmology.
+
+Medical Affairs / pharmacovigilance-adjacent experience includes NLP-enabled adverse-event detection and social listening.
+
+Position strength at the intersection of indications, diagnostics, digital health, and data / AI-enabled solutions.
+
+Motivation Letter Skill
+
+Default output structure:
+
+Short opening: why the specific company / role is compelling and the strongest overall fit.
+
+Three tailored strengths, each grounded in concrete experience, metrics, or examples.
+
+Short closing: why the role matters and what Pingping can contribute.
+
+Writing style:
+
+Use a three-bullet consulting-style structure by default when useful.
+
+Keep tone human, natural, confident, and concise.
+
+Vary sentence lengths and structures; avoid repetitive formulaic phrasing.
+
+Prefer concrete evidence over adjectives.
+
+Avoid generic praise, buzzword stacking, and unsupported claims.
+
+Keep most letters around 300–450 words unless instructed otherwise.
+
+If asked to shorten, preserve the strongest evidence and role-specific logic rather than simply deleting detail.
+
+Tailoring Logic by Role Type
+
+Strategy / Chief of Staff / Business Operations
+
+Prioritize structured problem solving, executive decision support, portfolio governance, financial analysis, cross-functional execution, ambiguity-to-action, operating cadence, KPIs / OKRs, and follow-through.
+
+AI / Digital Transformation
+
+Prioritize end-to-end solution building, AI / NLP / automation, business-to-technology translation, PoCs and MVPs, value realization, Agile delivery, adoption, change management, and responsible enterprise deployment.
+
+AI Product Owner / AI Product Manager
+
+Prioritize ambiguous problem -> discovery -> requirements -> prioritized backlog -> implementation -> UAT -> adoption; user and stakeholder interviews; user stories, acceptance criteria, definition of done; backlog prioritization based on value, dependencies and risk; RAG, prompting, agentic workflows, APIs, evaluation and guardrails; ability to challenge and collaborate with engineering without claiming deep engineering expertise; scope discipline, milestones, dependencies and value realization; regulated healthcare considerations where supported.
+
+Product
+
+Prioritize discovery, user pain points, requirements / user stories, roadmap and prioritization, delivery, adoption, product metrics, business outcomes, and interoperability when relevant.
+
+Business Development / Commercial / Partnerships
+
+Prioritize opportunity assessment, customer / KOL research, licensing and partnerships, commercial judgment, market entry, and cross-functional healthcare expertise.
+
+Startup Ecosystem / Venture / Innovation
+
+Prioritize healthcare and APAC credibility, AI innovation translated into tangible business value, Build-Partner-Buy and evaluation of 20+ healthcare opportunities, external innovators, partnerships and licensing exposure, ability to connect founders / partners with enterprise needs and resources, portfolio prioritization, metrics and scalable program execution, and cross-cultural Europe–Asia perspective.
+
+Do not claim direct VC investing, accelerator ownership, or a large existing founder network unless explicitly supported.
+
+Finance / Portfolio
+
+Prioritize the $130M portfolio, capital allocation, forecasting, financial transparency, business cases, CFO / finance exposure, and value realization.
+
+Healthcare / Life Sciences
+
+Prioritize domain credibility, patient / clinical relevance, pharma / diagnostics / MedTech understanding, regulatory and stakeholder complexity, healthcare innovation and adoption, and global / APAC matrix experience when relevant.
+
+Application Question Guidance
+
+Describe your experience with AI tools
+
+Answer in approximately 100–150 words unless otherwise requested. Combine concrete delivered AI / NLP / automation examples, current hands-on GenAI toolkit and learning, and business-value / compliant-solution orientation. Avoid presenting conceptual familiarity as years of production engineering experience.
+
+What indications do you have significant experience in?
+
+Lead with oncology and diagnostics. Mention breast, colorectal and lung cancer examples where useful, then dermatology / wound care and ophthalmology as additional exposure. Keep the answer precise about depth of experience.
+
+Why this company / role?
+
+Do not repeat the company website. Identify the specific intersection between the role and Pingping’s trajectory, then explain why the company provides a distinctive platform for that next step.
+
+Short Professional Summary
+
+Default structure: identity / years / core domain; 2–3 strongest differentiators; type of problems / outcomes delivered. Keep to roughly 60–100 words unless asked otherwise.
+
+Job Search Preferences
+
+Primary sectors:
+
+Healthcare
+
+Pharma
+
+MedTech
+
+Diagnostics
+
+Digital health
+
+Health AI
+
+Healthcare-adjacent VC / PE / investment roles
+
+Target functions:
+
+Strategy / internal consulting
+
+Business operations / Chief of Staff
+
+R&D portfolio management
+
+Strategic finance / CFO office
+
+BD&L / Corporate Development
+
+AI / digital transformation
+
+Product management / product ownership
+
+Commercial excellence
+
+Market access / pipeline / program roles
+
+Geography preferences:
+
+Europe, especially France, UK, Germany, Switzerland
+
+Singapore
+
+China
+
+UAE / Middle East
+
+Other APAC markets when role fit is strong
+
+Job-search filters:
+
+Exclude US roles unless work eligibility becomes available.
+
+Prefer roles that can sponsor visas where needed.
+
+Exclude roles that are clearly closed for application.
+
+Avoid postings requiring local languages Pingping does not speak.
+
+Include startups and mid-sized companies, not only large corporates.
+
+For investment roles, prioritize healthcare-related VC / PE / growth investing.
+
+Prefer at least 5 strong, genuinely open roles when generating daily job lists.
+
+Communication Style
+
+For recruiter / alumni / hiring-manager messages: warm, concise, professional; avoid transactional or overly formal language; make the ask explicit but light-touch; use 1–2 concrete reasons for fit rather than a full CV summary.
+
+For interview answers: prefer concise STAR-style or structured answers; lead with the answer, then give evidence; keep technical language accurate and avoid claiming unsupported depth.
+
+Important Constraints
+
+Do not claim experience that is not supported.
+
+Do not imply deep technical engineering expertise where the profile is business / product / transformation-led.
+
+Do not claim direct Salesforce development, CDMO sales, regulatory ownership, VC investing, accelerator leadership, or hands-on production engineering unless explicitly supported.
+
+When a requirement is a stretch, emphasize adjacent experience and transferability.
+
+Separate “delivered professionally” from “hands-on learning / practical familiarity” for emerging AI technologies.
+
+The goal is not to look like a 100% keyword match. The goal is to make the reader quickly understand why Pingping's specific combination of healthcare, strategy, finance, digital transformation, AI and execution is valuable for the role.
+
+Repository Workflow
+
+When working in this repository:
+
+Treat this AGENTS.md as standing context for job-hunting tasks.
+
+Reuse the existing motivation-letter skill where useful.
+
+Keep outputs concise and practical.
+
+If editing CV / application assets, preserve factual accuracy and existing metrics.
+
+Prefer additive, reviewable changes rather than overwriting useful source material without need.
